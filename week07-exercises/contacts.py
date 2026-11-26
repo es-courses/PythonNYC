@@ -13,7 +13,7 @@ contacts = {
 
 # I want to find the phone of James
 
-contacts['Donald']['phone'] = '654123414'
+contacts['James']['phone'] = '654123414'
 
 name = input("Name: ")
 if name in contacts:
