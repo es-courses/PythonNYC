@@ -17,14 +17,14 @@ class Dog(Animal):
         super().__init__(name, "dog")
 
     def draw(self):
-        print("draw a dog")
+        print(f"{self.name} \U0001F436")
 
 class Cat(Animal):
     def __init__(self, name):
         super().__init__(name, "cat")
 
-    def create_image(self):
-        print("image of a cat")
+    def draw(self):
+        print(f"{self.name} \U0001F431")
 
 
 
